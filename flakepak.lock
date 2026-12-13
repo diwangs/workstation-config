@@ -234,6 +234,35 @@
       },
       "runtime": "runtime/org.gnome.Platform/x86_64/51"
     },
+    "org.gnome.Papers": {
+      "fallback": {
+        "candidateRevision": "c9ea9ea0f7a3",
+        "confidence": "subject-and-app-id",
+        "evidence": "ostree-commit-subject",
+        "fetchSubmodules": true,
+        "manifest": "org.gnome.Papers.json",
+        "repository": "https://github.com/flathub/org.gnome.Papers.git",
+        "revision": "c9ea9ea0f7a3adec626bb9d55e74edce9f2545d4",
+        "treeHash": "sha256-iAzk+SEP0Tqj7X67DlYcMBgl9cAg7xgk/mEFc6lokV8="
+      },
+      "primary": "app/org.gnome.Papers/x86_64/stable",
+      "related": [
+        "runtime/org.freedesktop.Platform.GL.default/x86_64/26.08",
+        "runtime/org.freedesktop.Platform.GL.default/x86_64/26.08-extra",
+        "runtime/org.freedesktop.Platform.codecs-extra/x86_64/26.08-extra",
+        "runtime/org.gnome.Papers.Locale/x86_64/stable",
+        "runtime/org.gnome.Platform.Locale/x86_64/51"
+      ],
+      "request": {
+        "branch": "stable",
+        "pin": {
+          "commit": null,
+          "version": null
+        },
+        "provider": "flathub"
+      },
+      "runtime": "runtime/org.gnome.Platform/x86_64/51"
+    },
     "org.signal.Signal": {
       "fallback": {
         "candidateRevision": "3ef095d92811",
@@ -396,6 +425,16 @@
       "narHash": "sha256-Rj1bWn1YXjf3egOhCanhY9YnBZzxiorkWXV7+uT9A88=",
       "provider": "flathub"
     },
+    "app/org.gnome.Papers/x86_64/stable": {
+      "commit": "c2ae1082343f6c4221fdcc515101c1dafabce5303b1ec066761c308014b152ef",
+      "contentChecksum": "49878c70fc54b4e43edd2138d6c770c9aec890b9d809edd4096b674e8d3dd66b",
+      "metadata": {
+        "projectLicense": "GPL-2.0-or-later",
+        "version": "51.1"
+      },
+      "narHash": "sha256-N6ZCGU3HEmemuNEn1dXCo7tHlrAkNJKUh7VPqV8wh78=",
+      "provider": "flathub"
+    },
     "app/org.signal.Signal/x86_64/stable": {
       "commit": "9051625fcc21fd186536ad03978917f29a5e04d73c3ef70f0d3dcea60b405d56",
       "contentChecksum": "80d782820e2a7551c093f4c83188ddc1d265fccd498acbb900482ff9e16a42d9",
@@ -519,6 +558,12 @@
       "commit": "9ddcd8aac03511f33e44d8a7c229c5ecc6b3645677e38cfd5f17122ff0afd9a2",
       "contentChecksum": "be7188b327130db68534056a657e492f0a1ed2c317c5a8c366ffeb2b55bee44b",
       "narHash": "sha256-jbJEKpQ/OyDquJr7NwC16DgRti3zsU38HO2whBrzYDc=",
+      "provider": "flathub"
+    },
+    "runtime/org.gnome.Papers.Locale/x86_64/stable": {
+      "commit": "5dce78cce0590e5c73848a8b6ae25e7c7a7881f0299b1c9b1625179ae1ac00be",
+      "contentChecksum": "c63a80d46b200326bd749b2dd7a732250dc5255e3b152d343eca300ecbd6fe5c",
+      "narHash": "sha256-tAvvW3PQGyPmi1pSSNFUYOhAmXp7Nu2/HlKrhNQ2FEo=",
       "provider": "flathub"
     },
     "runtime/org.gnome.Platform.Locale/x86_64/51": {

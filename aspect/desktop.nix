@@ -12,15 +12,16 @@
     gnome-connections
     gnome-console # In favor of kitty
     gnome-software # In favor of Bazaar and Firmware
+    epiphany # In favor of Zen
+    showtime # In favor of Celluloid
     baobab # Disk Usage Analyzer
     simple-scan # Document Scanner
     decibels # Audio Player
     yelp # Help
-    epiphany # In favor of Zen
-    showtime # In favor of Celluloid
 
     # Available directly from GNOME on Flatpak
     gnome-calculator
+    papers # Document Viewer
   ];
 
   # For Chromium-based program to use Wayland natively instead of XWayland

@@ -68,6 +68,7 @@ in
       # Official GNOME apps
       "org.gnome.Firmware"
       "org.gnome.Calculator"
+      "org.gnome.Papers"
       "io.github.kolunmi.Bazaar"
 
       # Cloud
@@ -120,6 +121,7 @@ in
         "io.github.celluloid_player.Celluloid"
         "org.signal.Signal"
         "org.gnome.Calculator"
+        "org.gnome.Papers"
         "io.github.kolunmi.Bazaar"
         "org.gnome.Firmware"
       ] global
