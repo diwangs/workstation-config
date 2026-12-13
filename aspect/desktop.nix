@@ -4,10 +4,20 @@
   services.desktopManager.gnome.enable = true;
   environment.gnome.excludePackages = with pkgs; [
     # Not used
-    epiphany # In favor of Zen
+    gnome-disk-utility # Disks
+    gnome-font-viewer # Fonts
+    gnome-maps
+    gnome-music
+    gnome-tour
+    gnome-connections
     gnome-console # In favor of kitty
-    showtime # In favor of Celluloid
     gnome-software # In favor of Bazaar and Firmware
+    baobab # Disk Usage Analyzer
+    simple-scan # Document Scanner
+    decibels # Audio Player
+    yelp # Help
+    epiphany # In favor of Zen
+    showtime # In favor of Celluloid
 
     # Available directly from GNOME on Flatpak
     gnome-calculator
