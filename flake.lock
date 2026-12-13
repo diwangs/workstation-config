@@ -64,11 +64,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796408176,
-        "narHash": "sha256-kg4kKOrHmhgukL4wvfobHMtdbD0bactr71dLNRVWHnc=",
+        "lastModified": 1797011691,
+        "narHash": "sha256-zrbrmDB3it8uQqUUAAH+y4XVFbdyze0Je1t1+2UbFEI=",
         "owner": "zed-industries",
         "repo": "delta-nix",
-        "rev": "1987ff8205c968594d51d27620ffebb344d587b8",
+        "rev": "f39962f81e6a5fb958f64d247d0f000cfe5ba482",
         "type": "github"
       },
       "original": {
@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796026689,
-        "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
+        "lastModified": 1796912355,
+        "narHash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
+        "rev": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
         "type": "github"
       },
       "original": {
@@ -105,11 +105,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1796702573,
-        "narHash": "sha256-jBRawOV6IFUgUfutWDzXuW8JSiSZTHPwAndRYkhDM5g=",
+        "lastModified": 1797134568,
+        "narHash": "sha256-i7zO6hN3swZklCRCvxp8K/9gv2D9z2B6BHQpLGxfb1E=",
         "owner": "rycee",
         "repo": "nur-expressions",
-        "rev": "358306efa2fa10186c98a41d1bfe9ceeb8b1f4a5",
+        "rev": "beae93fd403c8fd10112d146c628315bc29c385d",
         "type": "gitlab"
       },
       "original": {
@@ -181,8 +181,8 @@
         ]
       },
       "locked": {
-        "lastModified": 1797020175,
-        "narHash": "sha256-1ir4Fn6sIzcmp02gLTypgcWryJBnhE7YuI3SBrfPUlk=",
+        "lastModified": 1797195503,
+        "narHash": "sha256-Zi+fG1C0Jek9nOsy6JezdGTPSqJtT/jARVEczJ446bc=",
         "type": "tarball",
         "url": "https://github.com/diwangs/flakepak/archive/refs/heads/main.tar.gz"
       },
@@ -226,12 +226,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1796442876,
-        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
-        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
-        "revCount": 7675,
+        "lastModified": 1797138132,
+        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "revCount": 7695,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7675%2Brev-40c962e04f1b4b9cc9d3c2cbffd353671569e064/01a24457-da6b-7bf0-a483-786f9c1d3871/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7695%2Brev-e07373d2912055ee814b53067971ab098ac153d6/01a26dc8-2f5b-7281-8b11-f7972f6c669b/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -336,12 +336,12 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-        "revCount": 1133805,
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "revCount": 1139489,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.1.1133805%2Brev-c555305170f8bdcc9d420912c04cdf3d6d61d08c/01a23573-2b50-7ea0-a82e-dfd6fbc28342/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.1.1139489%2Brev-a349d4b3ce421fa2a68b233bf13609665ebf0884/01a264e6-19f4-74f1-a2d8-3b75808ac8bd/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -350,12 +350,12 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1796288735,
-        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
-        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
-        "revCount": 1130475,
+        "lastModified": 1797089183,
+        "narHash": "sha256-8pBgmprtVWV3hA7J31K7NwHl9W8G9B27mjrBEAHa/yM=",
+        "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
+        "revCount": 1131858,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2611.1130475%2Brev-dd3cfcafd3168dacca0c76edcb40f60247041ade/01a23f8e-3fdd-7462-a727-7814ccbff615/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2611.1131858%2Brev-ff8c1669a92f2e940794464130164ea73ed8c9a6/01a26de8-fb52-7982-9f0e-6ca73a2c97ad/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -534,12 +534,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1796276933,
-        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
-        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
-        "revCount": 699,
+        "lastModified": 1796678579,
+        "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
+        "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
+        "revCount": 701,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/numtide/treefmt-nix/0.1.699%2Brev-6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf/01a23cfe-5591-7061-853f-2fa1f65dcf4e/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/numtide/treefmt-nix/0.1.701%2Brev-a6b1779a5e91ce6f4533c1dba3317c5f2d71510a/01a25427-c3da-7723-9a11-8c2d93da1645/source.tar.gz"
       },
       "original": {
         "type": "tarball",

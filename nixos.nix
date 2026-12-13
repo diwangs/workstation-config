@@ -48,7 +48,6 @@
     # (import ./package/overlay/codex-acp/overlay.nix)
     # YubiKey packages
     (import ./package/overlay/yubikey-agent.nix)
-    (import ./package/overlay/age-plugin-yubikey/overlay.nix)
 
     (import ./package/overlay/key-rack/overlay.nix)
 

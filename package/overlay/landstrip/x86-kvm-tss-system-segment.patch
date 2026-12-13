@@ -1,6 +1,6 @@
---- a/packages/landstrip/src/platform/linux/kvm/machine/x86_64.rs
-+++ b/packages/landstrip/src/platform/linux/kvm/machine/x86_64.rs
-@@ -1213,6 +1213,9 @@
+--- a/packages/landstrip/src/platform/linux/machine/vm/x86_64.rs
++++ b/packages/landstrip/src/platform/linux/machine/vm/x86_64.rs
+@@ -1212,6 +1212,9 @@
          sregs.gs.selector = 0;
          sregs.ss = sregs.ds;
          sregs.tr = Self::segment(TSS_SELECTOR, SEGMENT_TYPE_BUSY_TSS, 0, false);
