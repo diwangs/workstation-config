@@ -1,5 +1,5 @@
 final: prev: {
-  # Drop this override once nixpkgs packages SeaDrive with FUSE 3.
+  # Drop the FUSE 3 workaround once nixpkgs supports it, keeping HTTP/3.
   seadrive-fuse =
     (prev.seadrive-fuse.override { fuse = final.fuse3; }).overrideAttrs
       (old: {
@@ -15,6 +15,16 @@ final: prev: {
         meta = old.meta // {
           broken = false;
         };
+
+        # SeaDrive resets curl handles between requests. Prefer HTTP/3 on
+        # each direct HTTPS request, with fallback to HTTP/2 or HTTP/1.1.
+        postPatch = (old.postPatch or "") + ''
+          substituteInPlace src/http-tx-mgr.c --replace-fail \
+            'set_proxy (curl, is_https);' \
+            'set_proxy (curl, is_https);
+              if (is_https && !seaf->use_http_proxy)
+                  curl_easy_setopt(curl, CURLOPT_HTTP_VERSION, CURL_HTTP_VERSION_3);'
+        '';
       });
 
   seadrive-gui = prev.seadrive-gui.overrideAttrs (old: {
