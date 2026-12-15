@@ -71,7 +71,7 @@
     # Official Hermes Desktop package.
     # Update with package/overlay/hermes-desktop/update.sh.
     hermes-agent = {
-      url = "github:NousResearch/hermes-agent/v1.0.3";
+      url = "github:NousResearch/hermes-agent/v1.0.4";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
