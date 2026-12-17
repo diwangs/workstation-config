@@ -29,6 +29,10 @@ in
     lanzaboote.nixosModules.lanzaboote
   ];
 
+  users.users.diwangs.openssh.authorizedKeys.keys = [
+    (import ./identity/ssh.nix).diwangsBot
+  ];
+
   boot = {
     loader = {
       systemd-boot.enable = lib.mkForce false;
