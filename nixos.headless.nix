@@ -37,9 +37,6 @@
 
   nixpkgs.overlays = [
     (import ./package/overlay/landstrip/overlay.nix)
-    # oo7 → git main (aws-vault content type + portal token fixes). See
-    # package/overlay/oo7.nix.
-    (import ./package/overlay/oo7.nix)
     # (import ./package/overlay/codex/overlay.nix)
     # (import ./package/overlay/codex-acp/overlay.nix)
   ];

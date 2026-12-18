@@ -41,9 +41,9 @@
     (import ./package/overlay/hermes-desktop/overlay.nix {
       hermes-agent = self.inputs.hermes-agent;
     })
-    # oo7 → git main lives in nixos.headless.nix. It supersedes the
-    # claude-desktop-side DbusSecretPortal workaround below (patch/oo7.nix,
-    # still disabled). See package/overlay/oo7.nix.
+    # nixpkgs' oo7 (>= 0.7.3) carries the aws-vault content type, portal token
+    # and item-persistence fixes. It supersedes the claude-desktop-side
+    # DbusSecretPortal workaround below (patch/oo7.nix, still disabled).
     # (import ./package/overlay/codex/overlay.nix)
     # (import ./package/overlay/codex-acp/overlay.nix)
     # YubiKey packages
