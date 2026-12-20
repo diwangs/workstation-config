@@ -78,8 +78,8 @@ opens and unusual flags retain the existing behavior.
 +}
 --- a/packages/landstrip/src/platform/linux/container/fs.rs
 +++ b/packages/landstrip/src/platform/linux/container/fs.rs
-@@ -973,7 +973,8 @@
-         let resolved = target.label.clone();
+@@ -972,7 +972,8 @@
+         } = open_request;
          let refusals = Request::Open {
              target: target.target(),
 -            read: flags & libc::O_WRONLY == 0,

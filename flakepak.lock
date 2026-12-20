@@ -2,13 +2,13 @@
   "applications": {
     "app.zen_browser.zen": {
       "fallback": {
-        "candidateRevision": "5d75cd7e5462",
+        "candidateRevision": "4c34c635311b",
         "confidence": "subject-and-app-id",
         "evidence": "ostree-commit-subject",
         "manifest": "app.zen_browser.zen.yml",
         "repository": "https://github.com/flathub/app.zen_browser.zen.git",
-        "revision": "5d75cd7e54623327990800caddec09e4865cdada",
-        "treeHash": "sha256-yjbOtg+K1NK6XPELeYIQ64hBL9QCgVZ3+qscWvZRm0Y="
+        "revision": "4c34c635311bce5a8135a85c7fda8739e9f483ee",
+        "treeHash": "sha256-EJDxGoH58CxRYOljtj5BJllDBBp5GhkW71ZZtoDaspc="
       },
       "primary": "app/app.zen_browser.zen/x86_64/stable",
       "related": [
@@ -30,13 +30,13 @@
     },
     "com.moonlight_stream.Moonlight": {
       "fallback": {
-        "candidateRevision": "50797df452b4",
+        "candidateRevision": "5da6d15a7044",
         "confidence": "subject-and-app-id",
         "evidence": "ostree-commit-subject",
         "manifest": "com.moonlight_stream.Moonlight.json",
         "repository": "https://github.com/flathub/com.moonlight_stream.Moonlight.git",
-        "revision": "50797df452b4044a8ee66371ab60b3be378bbfdc",
-        "treeHash": "sha256-hYphYuuO7GCRz1SdUwuFPwyKPYOlFVAN//EG/yhEKzo="
+        "revision": "5da6d15a704403ac4f295b0aa06c2f7f2c85e905",
+        "treeHash": "sha256-lINdWyWzeXXQUjjcjtRHx4giOnZrGnFYXZijW5w0keY="
       },
       "primary": "app/com.moonlight_stream.Moonlight/x86_64/stable",
       "related": [
@@ -94,14 +94,14 @@
     },
     "in.cinny.Cinny": {
       "fallback": {
-        "candidateRevision": "757f093f5b66",
+        "candidateRevision": "0bbe2a2ea773",
         "confidence": "subject-and-app-id",
         "evidence": "ostree-commit-subject",
         "fetchSubmodules": true,
         "manifest": "in.cinny.Cinny.yml",
         "repository": "https://github.com/flathub/in.cinny.Cinny.git",
-        "revision": "757f093f5b66b14d6b4c5cfa4ab83f788b0554d0",
-        "treeHash": "sha256-qUzVSxJxxo6RfBpbHsBxOfn15lZfB2IMomBr5emJkXE="
+        "revision": "0bbe2a2ea773aec097cc436d90d74c81e8430085",
+        "treeHash": "sha256-04JBWjkLbOL8wreK/m81+8yTZJX6S7vzr0xMJyc9JJU="
       },
       "primary": "app/in.cinny.Cinny/x86_64/stable",
       "related": [
@@ -265,13 +265,13 @@
     },
     "org.signal.Signal": {
       "fallback": {
-        "candidateRevision": "3ef095d92811",
+        "candidateRevision": "ee1c7ede5053",
         "confidence": "subject-and-app-id",
         "evidence": "ostree-commit-subject",
         "manifest": "org.signal.Signal.yaml",
         "repository": "https://github.com/flathub/org.signal.Signal.git",
-        "revision": "3ef095d92811d9c278420400721c87bda860f6fa",
-        "treeHash": "sha256-9vA2erqr653QF1WCfyYmcpMMZlAt21sfti6SV+RL+4w="
+        "revision": "ee1c7ede5053eede5bc9c217a6ec3182ccba7d88",
+        "treeHash": "sha256-ZYV6fJNZSUPXILtnI8qjwQF/aEZzJrK5XXbzIyASlRo="
       },
       "primary": "app/org.signal.Signal/x86_64/stable",
       "related": [
@@ -318,23 +318,23 @@
   },
   "revisions": {
     "app/app.zen_browser.zen/x86_64/stable": {
-      "commit": "668bc402d3fc619a732ecc7e4f3b8f010db8c223e97d1e9a94dbbd6add2463df",
-      "contentChecksum": "f22ef39ce924b6e087c01ab77c5f05edaf94b72b8f65941150545128197299cc",
+      "commit": "955727a9fe51e2289d456f148cc3bc52751cdbfc418c62c2162ea3a3cdd272d9",
+      "contentChecksum": "9f0d7d760db34f55959ce845a8c9a338f754f63b4b6a78d9f9789c9b8b40b0ae",
       "metadata": {
         "projectLicense": "MPL-2.0",
-        "version": "1.26b"
+        "version": "1.27.1b"
       },
-      "narHash": "sha256-vZHJ6aIAtW3gZFnMO6wI991EajnGvx0g2a1Z0vCwFM4=",
+      "narHash": "sha256-8CGK7Rc9YaSqIfnn016yhlXE6phn5Cumb9Indnh3wB4=",
       "provider": "flathub"
     },
     "app/com.moonlight_stream.Moonlight/x86_64/stable": {
-      "commit": "3cb5303c4fd94ca0df3678c032dbc2c0d52f3a29970213ff6c52798d4456f402",
-      "contentChecksum": "6c702e5406eb733c933e0a1dd4b2ebbc86c8908840fa98706c6f72075c4f2ef3",
+      "commit": "ba5a6826679cf6d8694d541af4c0f4bb025a5fee409a3e5b33afb3a9d47b1d57",
+      "contentChecksum": "ce1c017677aa1df10c9a8f086d6de5a8987e73c1ab8910ceaa65b31e7049a7bf",
       "metadata": {
         "projectLicense": "GPL-3.0+",
         "version": "6.2.0"
       },
-      "narHash": "sha256-yz6Vali3DScqna3YJ3EYxN8p95CzaGm4O+oed6hEkNE=",
+      "narHash": "sha256-bjbt6Bo5TlT5rD7xKKRnJ01NCb01TMcI9LERHBt5zp8=",
       "provider": "flathub"
     },
     "app/com.slack.Slack/x86_64/stable": {
@@ -376,13 +376,13 @@
       "provider": "flathub"
     },
     "app/in.cinny.Cinny/x86_64/stable": {
-      "commit": "50ff80619e86620b3d9842b2f0a534d17a36c17c6568af8d3087e9cce37b6c5e",
-      "contentChecksum": "7b0cc819df8d42b64d5e868790add0be5781f819d618111b24364c3370233f78",
+      "commit": "0b48ba2c8ef951df2f802b26a5bcefdcdc16bc8dcf9b371b7c42cf1e003eccc6",
+      "contentChecksum": "7f408836b842388ab9c157362afb63e9f315b9bf60f841021f37b315d7666570",
       "metadata": {
         "projectLicense": "AGPL-3.0-only",
-        "version": "5.0.2"
+        "version": "5.0.3"
       },
-      "narHash": "sha256-18rkwPPwa/uQZaYmkvsXPgNTJXlnKSXvrc22AbzQI1E=",
+      "narHash": "sha256-LarUgV43vaUszUzfb6DjpcPYoNopcFFEKtya5bqQID8=",
       "provider": "flathub"
     },
     "app/io.github.celluloid_player.Celluloid/x86_64/stable": {
@@ -436,18 +436,18 @@
       "provider": "flathub"
     },
     "app/org.signal.Signal/x86_64/stable": {
-      "commit": "9051625fcc21fd186536ad03978917f29a5e04d73c3ef70f0d3dcea60b405d56",
-      "contentChecksum": "80d782820e2a7551c093f4c83188ddc1d265fccd498acbb900482ff9e16a42d9",
+      "commit": "d1fbddffdc366f3392fc8c334526dc2f92cad72f22fa7f07ea48936d15ebad7e",
+      "contentChecksum": "a9f7d857931c52078d447739f93a8ae4aac6d84ee88a0b41e66689526283d07a",
       "metadata": {
         "projectLicense": "AGPL-3.0-only",
-        "version": "8.38.0"
+        "version": "8.39.3"
       },
-      "narHash": "sha256-30gu4te2u90Xwu/VyQOX0pupj2JTtYZyjAPhZt+54QE=",
+      "narHash": "sha256-nIwjkizWgIz5bxMjUh1st4Rxubh5tJ2bXzJAXkolt+k=",
       "provider": "flathub"
     },
     "app/us.zoom.Zoom/x86_64/stable": {
-      "commit": "1e8d53b00f4c54db50364e0914bbf94bf7110f1547bd67b27f22e877929c6757",
-      "contentChecksum": "a1d688948edecd350e2a3322bd5df7d13da8e768a964b25d094cabc32604abf4",
+      "commit": "eb069f8fd0f9f2e0fd8f2dd295c6af94991a59223334bb8b2848c098eebd3403",
+      "contentChecksum": "fe014194b5108c9ccba12c11d0b7a34f50c42fac21990ad0108aa55f6a01feee",
       "extraData": [
         {
           "downloadSize": 304603312,
@@ -461,13 +461,13 @@
         "projectLicense": "LicenseRef-proprietary",
         "version": "7.2.5.6661"
       },
-      "narHash": "sha256-rBcaHnA20XCDCjQ+SGpN8VwR1KsZaHxlxy6mttEYoog=",
+      "narHash": "sha256-KIRiwdA5DRRm3mtj8j8XMcfwpsAkZJ5tCefc92N6CVA=",
       "provider": "flathub"
     },
     "runtime/app.zen_browser.zen.Locale/x86_64/stable": {
-      "commit": "80c5718cecba4700f75a92e7205873b6786f10b9fe869b2b66126be296a6f5cf",
+      "commit": "8a0b4a5c75f91944415162bf7fc76fc9d65e0b5f8d7f366b9829875ea147326e",
       "contentChecksum": "1110d5243d5b56398e159f0449fde71ed74c2e18c10a40fe281d9f2391b5b368",
-      "narHash": "sha256-2CfoJTG7ccfNWV3pgXxNC22o8OoqinEWSikqgghgQyc=",
+      "narHash": "sha256-HPUMD+DKzfV5USHkge1cOvzxuhifRCJ+bv4fyN51q3Q=",
       "provider": "flathub"
     },
     "runtime/io.github.celluloid_player.Celluloid.Locale/x86_64/stable": {
@@ -483,15 +483,15 @@
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08": {
-      "commit": "faea141e54b9c74e75d571e3b001d6a80f2b6757221fd8f29b937ff2486ee2b9",
-      "contentChecksum": "55e8ecac2586c420a6e1c88100012da294a2346321135c8699dce1a4d52c1b58",
-      "narHash": "sha256-182UD64VJYw44nEpLsgnjVqECy8E8y1kye3a/vwutRQ=",
+      "commit": "fdb54f2fff4d67211d7cc02fb67e6c9c0279dddb4927d49593279e0d2e752f82",
+      "contentChecksum": "64ee3d9b33eec8cf770a2818646079e69f04b0fa62e2760519741db60ac3035c",
+      "narHash": "sha256-im8YcFZ1joggBl+v0IZDd+Y4ygCoQtDluZYrGxqtgp0=",
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08-extra": {
-      "commit": "ea550d0bdbaa416e3b9dbd51a55f5f73612e7c3fe9b1d3733791ed4004f3020b",
-      "contentChecksum": "f328ad9c77ab324a7af16f2483f2384139b8e149e4aef0107c8bc32890be7fc2",
-      "narHash": "sha256-CsxT0ghCdK85bwMtOrnaHqZqLG24W2/GsMptzrlrWl0=",
+      "commit": "0ac9ce0d3eec050c80e763e64b40d6efd80b2402322bbe74eee8ac2fe74973ee",
+      "contentChecksum": "931bf28a78043b5b93d3c003a6bca86e254a5718a9623116d3be7b1e9556656d",
+      "narHash": "sha256-7Cw1xGiefjFfszwZa1wtL2DT5wkvnSz66RWA450ATjM=",
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform.GL.default/x86_64/26.08": {
@@ -507,9 +507,9 @@
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform.Locale/x86_64/25.08": {
-      "commit": "2c242953ed891c402f6443e122bb210d2fcc0202083ab53e3db36c19f29f8cc4",
-      "contentChecksum": "b61933842d82fcc584c2bab112d9a870c671cd956f10a149af75deb6562dff63",
-      "narHash": "sha256-pBhcIdad/C1nCA8hZ3E92xpvUFK38NdpMdqezkBDOe4=",
+      "commit": "a35aea5cb82d18bc4a624e729b3bd59b6ace7966d1483282f6985b4234449b92",
+      "contentChecksum": "2470966f08dddc10a2b54b38baef3c5535da24d569f4142eda251d2091fae161",
+      "narHash": "sha256-eyMCTZcLeAfWoUTbEEJ99VLGcHv33whCPcrx1vRyfDs=",
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform.Locale/x86_64/26.08": {
@@ -525,9 +525,9 @@
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform.codecs-extra/x86_64/25.08-extra": {
-      "commit": "3bf3b955b0227dc63cc89d9b450a03559cf0700b6e04eeb08964d39642dc58ad",
-      "contentChecksum": "ed359e6428f179ecbcfb09bb27cbd5d77dd7c1cf14c4655c03bdcac54b777dd7",
-      "narHash": "sha256-iO/qFskL5eWQkkVr4wxw25Sw5mwp7Nf159BHxaTd3Q4=",
+      "commit": "a46f83122ab8f3e36018b9ccac5dae47b1f2c97a4cda637142d89c311ea8aee6",
+      "contentChecksum": "ee7fa0c66ae6092f783d3138176e16b6b8db715d48e65bdd670935cdc1b6bb94",
+      "narHash": "sha256-xekB0HomqM/v0y3wrRP9tNxiCT4J3KWvtm21hNb/I70=",
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform.codecs-extra/x86_64/26.08-extra": {
@@ -537,9 +537,9 @@
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform/x86_64/25.08": {
-      "commit": "d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef",
-      "contentChecksum": "4767f16bd35af475c6aad12293a897f0749d474428769fd3d861b156e5bc5178",
-      "narHash": "sha256-5pYcuWRrl7GOPkFRLKTy2CcvdfTSgEfatqFfYcdJWJo=",
+      "commit": "a567a7c84ac71e89f5a42ccfb49b9c9ba82290878b91f76de4d70206e55d283b",
+      "contentChecksum": "da2e916b574342b32bee31377a047247e15a3ffa911ff5436b5b1dc634a8a55e",
+      "narHash": "sha256-WGLWJ6Vq+t5hR1YvgYi3KF2VSEoJ6In6glkxXWsjOBU=",
       "provider": "flathub"
     },
     "runtime/org.freedesktop.Platform/x86_64/26.08": {
@@ -585,15 +585,15 @@
       "provider": "flathub"
     },
     "runtime/org.kde.Platform.Locale/x86_64/6.11": {
-      "commit": "b8bf5b5bf2c90301a7067862a74daee53682e8cb25b64a1106ec92645b55290a",
-      "contentChecksum": "c290f927271446f8565f0d3c4dfee27d08a705641159a9298a2ea307364eae6e",
-      "narHash": "sha256-AQONzZ03jGeY2bAicilyFiWBXoxPKGfrDB2INvD6K2c=",
+      "commit": "de6f301a2393bec7acc04822a8b418203b24e5bf568d0b9675d3647d03d65eca",
+      "contentChecksum": "2404653627f739e38537e379a16ca28e2553cd3e13cd96a45f5e575d0f97a4d6",
+      "narHash": "sha256-OFmsIhxRvrrguAQWxtfLioOaZHJstrMrTGSPcdeEDYE=",
       "provider": "flathub"
     },
     "runtime/org.kde.Platform/x86_64/6.11": {
-      "commit": "2c059c881e5059ea801dc963cc970b83d775de03b98e9f570b31790e1f92ab5d",
-      "contentChecksum": "c0026e34504460dfed0f3bf2c27a51809bf995353c77d7f0e400b0f07f5e9cbf",
-      "narHash": "sha256-VITnoyfI0hf2KkYRtk0mKYDyj7vRwPGXUZwpZKzLLtk=",
+      "commit": "f13c8476b4e4a75519ad5ecb5cba0c680a7d76b7b4bd2d6b53d054dc6ea56880",
+      "contentChecksum": "6d43f0049cb498d3ea78d71fdd412977bacbdc97311f4cb152880bbb1ed1f860",
+      "narHash": "sha256-6hNYE1HEMcOoP+N8/xZQ3Iq/EYTigxIlsSRPlrmM/H0=",
       "provider": "flathub"
     }
   },
