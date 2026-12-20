@@ -1,0 +1,102 @@
+Allow directory-only O_PATH traversal without granting content reads.
+
+Nix 2.35 opens ancestors with O_PATH | O_DIRECTORY while resolving paths.
+These descriptors cannot read file contents or enumerate directories.
+Both Linux backends incorrectly mediate them as read requests. Exempt only
+plain directory path handles; preserve hard read denials, alias checks,
+path resolution, and all ordinary read/write checks. Non-directory O_PATH
+opens and unusual flags retain the existing behavior.
+
+--- a/packages/landstrip/src/platform/linux/mediation.rs
++++ b/packages/landstrip/src/platform/linux/mediation.rs
+@@ -68,6 +68,18 @@
+ }
+
+ impl Target<'_> {
++    /// A directory path handle grants traversal, not reading or enumeration.
++    /// Keep hard denials and unusual flag combinations subject to policy.
++    pub(crate) fn directory_traversal(&self, flags: i32, rules: &AccessPolicy) -> bool {
++        const REQUIRED: i32 = libc::O_PATH | libc::O_DIRECTORY;
++        const ALLOWED: i32 = REQUIRED | libc::O_CLOEXEC | libc::O_NOFOLLOW;
++        flags & REQUIRED == REQUIRED
++            && flags & !ALLOWED == 0
++            && !rules
++                .read_denials
++                .is_denied_always(self.label, self.lexical)
++    }
++
+     fn aliased(&self) -> bool {
+         self.label != self.lexical
+     }
+@@ -320,3 +332,47 @@
+         Verdict(refusals)
+     }
+ }
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    use crate::policy::settings::Settings;
++    use serde_json::json;
++
++    #[test]
++    fn directory_traversal_keeps_content_and_hard_denials_protected() {
++        let rules: Settings = serde_json::from_value(json!({
++            "filesystem": { "denyRead": ["/tmp"] }
++        }))
++        .unwrap();
++        let rules = rules.resolve(Path::new("/tmp")).unwrap();
++        let target = Target {
++            label: Path::new("/tmp"),
++            lexical: Path::new("/tmp"),
++        };
++        let flags = libc::O_PATH | libc::O_DIRECTORY;
++        assert!(target.directory_traversal(flags, &rules));
++        assert!(target.directory_traversal(flags | libc::O_CLOEXEC, &rules));
++        assert!(target.directory_traversal(flags | libc::O_NOFOLLOW, &rules));
++        for flags in [libc::O_DIRECTORY, libc::O_PATH, flags | libc::O_CREAT] {
++            assert!(!target.directory_traversal(flags, &rules));
++        }
++        assert!(
++            rules
++                .read_access_reason(target.label, target.lexical)
++                .is_some()
++        );
++
++        let hard: Settings = serde_json::from_value(json!({
++            "filesystem": { "denyReadAlways": ["/tmp"] }
++        }))
++        .unwrap();
++        let hard = hard.resolve(Path::new("/tmp")).unwrap();
++        assert!(!target.directory_traversal(flags, &hard));
++        let alias = Target {
++            label: Path::new("/"),
++            lexical: Path::new("/tmp"),
++        };
++        assert!(!alias.directory_traversal(flags, &hard));
++    }
++}
+--- a/packages/landstrip/src/platform/linux/container/fs.rs
++++ b/packages/landstrip/src/platform/linux/container/fs.rs
+@@ -973,7 +973,8 @@
+         let resolved = target.label.clone();
+         let refusals = Request::Open {
+             target: target.target(),
+-            read: flags & libc::O_WRONLY == 0,
++            read: flags & libc::O_WRONLY == 0
++                && !target.target().directory_traversal(flags, policy),
+             write: flags & (libc::O_WRONLY | libc::O_RDWR | libc::O_CREAT | libc::O_TRUNC) != 0,
+             write_target: if target.anonymous {
+                 WriteTarget::Unnamed
+--- a/packages/landstrip/src/platform/linux/machine/policy.rs
++++ b/packages/landstrip/src/platform/linux/machine/policy.rs
+@@ -401,7 +401,8 @@
+         }
+         Request::Open {
+             target: resolved.target(),
+-            read: flags & libc::O_WRONLY == 0,
++            read: flags & libc::O_WRONLY == 0
++                && !resolved.target().directory_traversal(flags, &self.rules),
+             write: flags & WRITES != 0,
+             write_target: WriteTarget::Named,
+         }

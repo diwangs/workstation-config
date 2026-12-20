@@ -15,6 +15,8 @@ in
       ./xattr-unsupported-no-policy.patch
       # Intel VMX rejects a task register marked as a code/data segment.
       ./x86-kvm-tss-system-segment.patch
+      # Nix opens ancestor directories with O_PATH, without reading contents.
+      ./opath-directory-traversal.patch
     ];
 
     # `-F0` forbids fuzzy context matching, so a landstrip release that reworks
