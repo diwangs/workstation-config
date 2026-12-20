@@ -103,8 +103,13 @@ in
       "com.moonlight_stream.Moonlight" # Official
       {
         appId = "io.github.celluloid_player.Celluloid"; # Official
-        # Default to mpv hardware decoding (Preferences > Extra mpv options)
-        gsettings."io.github.celluloid-player.Celluloid".mpv-options = "--hwdec=auto";
+        gsettings."io.github.celluloid-player.Celluloid" = {
+          # Default to mpv hardware decoding (Preferences > Extra mpv options)
+          mpv-options = "--hwdec=auto";
+          # Open each file in its own window instead of replacing the
+          # current one (Preferences > Always open new window)
+          always-open-new-window = true;
+        };
       }
     ];
     overrides =
