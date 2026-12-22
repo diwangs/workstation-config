@@ -68,6 +68,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Elephant-Goldfish Model plugin for Codex and Claude Code.
+    egm = {
+      url = "github:google/elephant-goldfish-model";
+      flake = false;
+    };
+
     # Official Hermes Desktop package.
     # Update with package/overlay/hermes-desktop/update.sh.
     hermes-agent = {
@@ -108,6 +114,7 @@
       firefox-addons,
       nix-zed-extensions,
       delta-nix,
+      egm,
       hermes-agent,
       cua,
       treefmt-nix,

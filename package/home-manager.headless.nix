@@ -7,6 +7,7 @@
   config,
   pkgs,
   lib,
+  self,
   landstripPolicyBase, # shared sandbox policy, defined in aspect/secret.hm.nix
   landstripPolicyFile, # landstripPolicyBase materialized to JSON, also from aspect/secret.hm.nix
   mkAgentBashLandstripHook, # shared hook builder, also from aspect/secret.hm.nix
@@ -14,6 +15,9 @@
   ...
 }:
 let
+  # EGM skills also read the plugin's agents, docs, and document standards.
+  egm = self.inputs.egm.outPath;
+
   # Shared opt-in policy for both agents. The rootless Podman service runs
   # outside Landstrip with the user's authority; allow only its specific socket.
   dockerLandstripPolicyFile =
@@ -208,6 +212,7 @@ in
   # CLI agent: Codex
   programs.codex = {
     enable = true;
+    plugins = [ egm ];
     # Run the declarative hooks without an interactive trust prompt and trust
     # the project from which the CLI is launched. ACP configures both concerns
     # per thread instead, so its CODEX_PATH points directly to pkgs.codex.
@@ -337,6 +342,7 @@ in
   # CLI agent: Claude Code
   programs.claude-code = {
     enable = true;
+    plugins.egm = egm;
     # Merge into a writable settings.json so changes Claude Code persists (e.g.,
     # via /config) survive activation. Declared values below take precedence.
     mutableSettings = true;

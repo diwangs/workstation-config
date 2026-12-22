@@ -97,6 +97,22 @@
         "type": "github"
       }
     },
+    "egm": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797878169,
+        "narHash": "sha256-qlJ+FOeWD5u2WyNsAHKKL3nZpZrNMv1UDIFAGnQx+vE=",
+        "owner": "google",
+        "repo": "elephant-goldfish-model",
+        "rev": "636786c9706f999006deaf9d729e50580b3ae885",
+        "type": "github"
+      },
+      "original": {
+        "owner": "google",
+        "repo": "elephant-goldfish-model",
+        "type": "github"
+      }
+    },
     "firefox-addons": {
       "inputs": {
         "nixpkgs": [
@@ -455,6 +471,7 @@
         "cua": "cua",
         "delta-nix": "delta-nix",
         "disko": "disko",
+        "egm": "egm",
         "firefox-addons": "firefox-addons",
         "flakepak": "flakepak",
         "hermes-agent": "hermes-agent",
