@@ -190,7 +190,7 @@ rec {
       ${
         if machine then
           ''
-            exec ${lib.getExe pkgs.landstrip} run --backend machine -p ${policyFile} -- "$@"
+            exec ${lib.getExe pkgs.landstrip} run machine -p ${policyFile} -- "$@"
           ''
         else
           ''
@@ -205,7 +205,7 @@ rec {
               --bind-try /dev/shm /dev/shm \
               --proc /proc \
               --cap-drop ALL \
-              -- ${lib.getExe pkgs.landstrip} run --backend container -p ${policyFile} -- \
+              -- ${lib.getExe pkgs.landstrip} run container -p ${policyFile} -- \
               ${lib.getExe pkgs.tini} -s -- "$@"
           ''
       }
